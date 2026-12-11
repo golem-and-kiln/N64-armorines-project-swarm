@@ -1,0 +1,66 @@
+# splat64 configuration (S2 Semantic Decomp) — Armorines - Project SWARM (NARE)
+name: armorines_project_swarm
+sha1: d9f55acf77a54eeb7f62577aa5711769ebeadde3
+options:
+  basename: armorines_project_swarm
+  target_path: baserom/armorines_project_swarm.z64
+  base_path: ..
+  platform: n64
+  compiler: GCC
+  find_file_boundaries: True
+  disassemble_all: True
+  use_legacy_include_asm: False
+  ld_script_path: build/armorines_project_swarm.ld
+  symbol_addrs_path: config/symbol_addrs.txt
+  undefined_funcs_auto_path: config/undefined_funcs_auto.txt
+  undefined_syms_auto_path: config/undefined_syms_auto.txt
+  asm_path: asm
+  src_path: src
+  asset_path: assets
+  build_path: build
+
+segments:
+  - name: header
+    type: header
+    start: 0x0
+  - name: boot
+    type: bin
+    start: 0x40
+  - name: boot_code
+    type: code
+    start: 0x1000
+    vram: 0x80000400
+    subsegments:
+      - [0x1000, asm]
+  - name: main
+    type: code
+    start: 0x1118
+    vram: 0x80200518
+    subsegments:
+      - [0x1118, asm]
+  - name: main_data
+    type: code
+    start: 0xAB6A0
+    vram: 0x800AAAA0
+    subsegments:
+      - [0xAB6A0, rodata]
+  - name: code_ext1
+    type: code
+    start: 0xC6000
+    vram: 0x80400000
+    subsegments:
+      - [0xC6000, asm]
+  - name: ext1_data
+    type: code
+    start: 0xF0A34
+    vram: 0x8042AA34
+    subsegments:
+      - [0xF0A34, rodata]
+  - name: code_ext2
+    type: code
+    start: 0xFBA00
+    vram: 0x80435A00
+    subsegments:
+      - [0xFBA00, asm]
+  - [0xFD31C, bin, rom_data_and_overlays]
+  - [0x1000000]

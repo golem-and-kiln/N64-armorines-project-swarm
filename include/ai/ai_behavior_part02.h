@@ -1,0 +1,41 @@
+#ifndef AI_BEHAVIOR_PART02_H
+#define AI_BEHAVIOR_PART02_H
+
+#include "common.h"
+
+/* N64 RDP display list command words and field masks */
+#define AI_PART02_RDP_SETTIMG_RGBA16   0xFD100000U
+#define AI_PART02_RDP_SETTIMG_I16      0xFD900000U
+#define AI_PART02_RDP_SETTILE_RGBA16   0xF5100000U
+#define AI_PART02_RDP_SETTILE_I4_T100  0xF5800100U
+#define AI_PART02_RDP_SETTILE_I16_T100 0xF5900100U
+#define AI_PART02_RDP_LOADBLOCK        0xF3000000U
+#define AI_PART02_RDP_SETTILESIZE      0xF2000000U
+#define AI_PART02_RDP_RDPHALF_2        0xF1000000U
+#define AI_PART02_RDP_PIPESYNC         0xE7000000U
+#define AI_PART02_RDP_LOADSYNC         0xE6000000U
+#define AI_PART02_RDP_TEXRECT          0xE4000000U
+#define AI_PART02_RDP_RDPHALF_1        0xE1000000U
+
+#define AI_PART02_RDP_TILE1_SHIFTED    0x01000000U
+#define AI_PART02_RDP_TILE7_SHIFTED    0x07000000U
+/* G_SETTILE w1 maskS=5, maskT=5 (32x32 wrap period in texels) */
+#define AI_PART02_RDP_TILE_WRAP_32X32  0x00014050U
+#define AI_PART02_RDP_DSDX_DTDY_ONE    0x04000400U
+
+#define AI_PART02_COORD_MASK           0xFFFU
+#define AI_PART02_LINE_MASK            0x1FFU
+#define AI_PART02_TEXRECT_SCALE_ONE    0x400
+#define AI_PART02_LOADBLOCK_MAX_LRS    0x7FF
+#define AI_PART02_LOADBLOCK_DXT_UNIT   0x800
+#define AI_PART02_SUBPIXEL_SCALE_F     4.0f
+
+/* N64 RDP 64-bit display list command pair. */
+typedef struct AiPart02RdpCommand {
+    u32 w0;
+    u32 w1;
+} AiPart02RdpCommand;
+
+STATIC_ASSERT(sizeof(AiPart02RdpCommand) == 0x08U, "AiPart02RdpCommand size mismatch");
+
+#endif /* AI_BEHAVIOR_PART02_H */

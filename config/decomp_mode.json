@@ -1,0 +1,11 @@
+{
+  "mode": "semantic",
+  "platform": "n64",
+  "game": "Armorines - Project S.W.A.R.M.",
+  "binary_id": "NARE",
+  "verify_label": "Semantic C99 + Oracle",
+  "compiler": "clang -std=gnu99",
+  "target_compiler": "GCC",
+  "sdk_policy": "quarantined",
+  "oracle_repo": "../recomp"
+}

@@ -1,0 +1,43 @@
+{
+  "file": "<path/to/Nintedo> 64\\Armorines - Project SWARM\\Armorines - Project S.W.A.R.M. (U) [!].z64",
+  "filename": "Armorines - Project S.W.A.R.M. (U) [!].z64",
+  "format": "z64 (big-endian)",
+  "rom_bytes": 16777216,
+  "rom_mb": 16.0,
+  "z64_sha1": "d9f55acf77a54eeb7f62577aa5711769ebeadde3",
+  "z64_md5": "6e6e7a703c131adaddf4175e9037a2eb",
+  "title": "Armorines Project S.",
+  "game_id": "NARE",
+  "revision": "1.0",
+  "entry_pc": "0x80000400",
+  "release": "0x00001444",
+  "clock_rate": "0x0000000F",
+  "pi_bsd_dom1": "0x80371240",
+  "crc1": "0x1FB5D932",
+  "crc2": "0x3BA9481B",
+  "cic": "CIC-6102 / 7101",
+  "text_kb": 802,
+  "prologs_nonleaf": 2329,
+  "jr_ra_count": 3735,
+  "compiler_guess": "GCC",
+  "markers": [
+    "RNC1(1229)",
+    "RNC2(11729)"
+  ],
+  "rsp_ucodes": [
+    "RSP Gfx ucode F3DEX.NoN   fifo 2.05  Yoshitaka Yasumoto 1998 Nintendo.",
+    "RSP Gfx ucode L3DEX       fifo 2.05  Yoshitaka Yasumoto 1998 Nintendo."
+  ],
+  "code_regions": [
+    {
+      "start": "0x001000",
+      "end": "0x0AB400",
+      "size_kb": 681
+    },
+    {
+      "start": "0x0C6000",
+      "end": "0x0F0800",
+      "size_kb": 170
+    }
+  ]
+}

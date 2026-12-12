@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "gameId": "n64-armorines-project-s-w-a-r-m-u",
+  "gameKey": "armorines-project-s-w-a-r-m-u",
+  "displayTitle": "Armorines: Project S.W.A.R.M.",
+  "platform": "n64",
+  "platformLabel": "Nintendo 64",
+  "releaseDate": "1999-11-30",
+  "releaseYear": "1999",
+  "developer": "Acclaim Studios London",
+  "publisher": "Acclaim Entertainment",
+  "genre": "First-person shooter",
+  "summary": "Armorines: Project S.W.A.R.M. is a 1999 first-person shooter developed by Acclaim Studios London for the Nintendo 64 based on the Valiant Comics series.",
+  "libretroSystem": "Nintendo_-_Nintendo_64",
+  "libretroName": "Armorines - Project S.W.A.R.M. (USA)",
+  "wikipediaSlug": "Armorines:_Project_S.W.A.R.M.",
+  "steamGridDbGameId": 37256
+}

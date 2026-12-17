@@ -12,24 +12,13 @@
 
 ---
 
-**`armorines64`** splits the clean vanilla decompilation and the native PC port / mods into two unmistakable top-level folders for **Armorines: Project S.W.A.R.M.** (N64):
-
-| Folder | Purpose |
-|---|---|
-| **[`Kiln Decomp/`](Kiln%20Decomp/)** | Clean-room vanilla semantic C99 decompilation (`src/`, `include/`, `config/`, `docs/`, `bridge/`) &mdash; kept strictly separate from PC port changes and mods so researchers can inspect or appraise the vanilla decomp directly. |
-| **[`Golem PC Port/`](Golem%20PC%20Port/)** | Native PC port source, HAL, patches, CMake build configuration, and siloed `mods/` built with **Kiln** for **Golem**. |
-
-Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, and hardware documentation live under **`Kiln Decomp/`**, while the native PC port source and mods live under **`Golem PC Port/`**.
-
 > **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, combat, menu, audio, or save code.
 
 ## Kiln Decomp Progress
 
-- **C99 Source Units:** `259` clean files (`102,561` lines, `0` lint findings)
-- **Functions & Symbols:** `3,076` semantic C99 functions / `3,322` named symbols
-- **Recovered Types:** `2,613` structs / `11,513` named fields / `1,920` named globals
-
-## Subsystem Map (`Kiln Decomp/src/game/`)
+- 259 files totaling 102,561 lines of code
+- 3,076 functions with 3,322 symbols named
+- 2,613 structs, 11,513 fields, 1,920 globals
 
 | Folder | Files | Purpose |
 |---|---:|---|
@@ -46,10 +35,6 @@ Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, 
 | [`Kiln Decomp/src/game/player/`](Kiln%20Decomp/src/game/player/) | 27 | Player state machine, actions, and movement physics |
 | [`Kiln Decomp/src/game/render/`](Kiln%20Decomp/src/game/render/) | 34 | Scene rendering, particle emitters, lighting, and draw queues |
 | [`Kiln Decomp/src/game/world/`](Kiln%20Decomp/src/game/world/) | 22 | World state, sound bank/save tasks, and channel management |
-
-## Golem PC Port Contents (`Golem PC Port/`)
-
-Native Windows x64 PC port source (port/, game/, patches/, CMakeLists.txt).
 
 ## Legal & Clean-Room Notice
 
